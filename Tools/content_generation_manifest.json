@@ -1,0 +1,463 @@
+{
+  "updated_at": "2026-12-28T17:42:52+07:00",
+  "wallpapers": {
+    "target": 80,
+    "completed": 80,
+    "remaining": 0,
+    "collections": {
+      "Liquid Chrome": {
+        "completed": [ "lc_wp_01.jpg", "lc_wp_02.jpg", "lc_wp_03.jpg", "lc_wp_04.jpg", "lc_wp_05.jpg", "lc_wp_06.jpg", "lc_wp_07.jpg", "lc_wp_08.jpg", "lc_wp_09.jpg", "lc_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Obsidian": {
+        "completed": [ "ob_wp_01.jpg", "ob_wp_02.jpg", "ob_wp_03.jpg", "ob_wp_04.jpg", "ob_wp_05.jpg", "ob_wp_06.jpg", "ob_wp_07.jpg", "ob_wp_08.jpg", "ob_wp_09.jpg", "ob_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Ghost": {
+        "completed": [ "gh_wp_01.jpg", "gh_wp_02.jpg", "gh_wp_03.jpg", "gh_wp_04.jpg", "gh_wp_05.jpg", "gh_wp_06.jpg", "gh_wp_07.jpg", "gh_wp_08.jpg", "gh_wp_09.jpg", "gh_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Blood Chrome": {
+        "completed": [ "bc_wp_01.jpg", "bc_wp_02.jpg", "bc_wp_03.jpg", "bc_wp_04.jpg", "bc_wp_05.jpg", "bc_wp_06.jpg", "bc_wp_07.jpg", "bc_wp_08.jpg", "bc_wp_09.jpg", "bc_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Iridescent": {
+        "completed": [ "ir_wp_01.jpg", "ir_wp_02.jpg", "ir_wp_03.jpg", "ir_wp_04.jpg", "ir_wp_05.jpg", "ir_wp_06.jpg", "ir_wp_07.jpg", "ir_wp_08.jpg", "ir_wp_09.jpg", "ir_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Biomechanical": {
+        "completed": [ "bm_wp_01.jpg", "bm_wp_02.jpg", "bm_wp_03.jpg", "bm_wp_04.jpg", "bm_wp_05.jpg", "bm_wp_06.jpg", "bm_wp_07.jpg", "bm_wp_08.jpg", "bm_wp_09.jpg", "bm_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Abyss": {
+        "completed": [ "ab_wp_01.jpg", "ab_wp_02.jpg", "ab_wp_03.jpg", "ab_wp_04.jpg", "ab_wp_05.jpg", "ab_wp_06.jpg", "ab_wp_07.jpg", "ab_wp_08.jpg", "ab_wp_09.jpg", "ab_wp_10.jpg" ],
+        "remaining": []
+      },
+      "Corrupted Metal": {
+        "completed": [ "cm_wp_01.jpg", "cm_wp_02.jpg", "cm_wp_03.jpg", "cm_wp_04.jpg", "cm_wp_05.jpg", "cm_wp_06.jpg", "cm_wp_07.jpg", "cm_wp_08.jpg", "cm_wp_09.jpg", "cm_wp_10.jpg" ],
+        "remaining": []
+      }
+    }
+  },
+  "app_icon_packs": {
+    "target": 16,
+    "completed": 16,
+    "remaining": 0,
+    "glyphs": [
+      "Phone",
+      "Messages",
+      "Camera",
+      "Music",
+      "Mail",
+      "Clock",
+      "Photos",
+      "Notes",
+      "Calendar",
+      "Maps",
+      "Contacts",
+      "Settings",
+      "Browser",
+      "Files",
+      "Calculator",
+      "Weather",
+      "Podcasts",
+      "Reminders",
+      "Home",
+      "Video",
+      "Wallet",
+      "Books",
+      "Compass",
+      "Health",
+      "Search",
+      "Chat",
+      "Fitness",
+      "Store",
+      "Travel",
+      "Social"
+    ],
+    "packs": [
+      {
+        "id": "lc_ip_1",
+        "collection": "Liquid Chrome",
+        "files": [ "lc_ip_1-Phone.jpg", "lc_ip_1-Messages.jpg", "lc_ip_1-Camera.jpg", "lc_ip_1-Music.jpg", "lc_ip_1-Mail.jpg", "lc_ip_1-Clock.jpg", "lc_ip_1-Photos.jpg", "lc_ip_1-Notes.jpg", "lc_ip_1-Calendar.jpg", "lc_ip_1-Maps.jpg", "lc_ip_1-Contacts.jpg", "lc_ip_1-Settings.jpg", "lc_ip_1-Browser.jpg", "lc_ip_1-Files.jpg", "lc_ip_1-Calculator.jpg", "lc_ip_1-Weather.jpg", "lc_ip_1-Podcasts.jpg", "lc_ip_1-Reminders.jpg", "lc_ip_1-Home.jpg", "lc_ip_1-Video.jpg", "lc_ip_1-Wallet.jpg", "lc_ip_1-Books.jpg", "lc_ip_1-Compass.jpg", "lc_ip_1-Health.jpg", "lc_ip_1-Search.jpg", "lc_ip_1-Chat.jpg", "lc_ip_1-Fitness.jpg", "lc_ip_1-Store.jpg", "lc_ip_1-Travel.jpg", "lc_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "lc_ip_2",
+        "collection": "Liquid Chrome",
+        "files": [ "lc_ip_2-Phone.jpg", "lc_ip_2-Messages.jpg", "lc_ip_2-Camera.jpg", "lc_ip_2-Music.jpg", "lc_ip_2-Mail.jpg", "lc_ip_2-Clock.jpg", "lc_ip_2-Photos.jpg", "lc_ip_2-Notes.jpg", "lc_ip_2-Calendar.jpg", "lc_ip_2-Maps.jpg", "lc_ip_2-Contacts.jpg", "lc_ip_2-Settings.jpg", "lc_ip_2-Browser.jpg", "lc_ip_2-Files.jpg", "lc_ip_2-Calculator.jpg", "lc_ip_2-Weather.jpg", "lc_ip_2-Podcasts.jpg", "lc_ip_2-Reminders.jpg", "lc_ip_2-Home.jpg", "lc_ip_2-Video.jpg", "lc_ip_2-Wallet.jpg", "lc_ip_2-Books.jpg", "lc_ip_2-Compass.jpg", "lc_ip_2-Health.jpg", "lc_ip_2-Search.jpg", "lc_ip_2-Chat.jpg", "lc_ip_2-Fitness.jpg", "lc_ip_2-Store.jpg", "lc_ip_2-Travel.jpg", "lc_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "ob_ip_1",
+        "collection": "Obsidian",
+        "files": [ "ob_ip_1-Phone.jpg", "ob_ip_1-Messages.jpg", "ob_ip_1-Camera.jpg", "ob_ip_1-Music.jpg", "ob_ip_1-Mail.jpg", "ob_ip_1-Clock.jpg", "ob_ip_1-Photos.jpg", "ob_ip_1-Notes.jpg", "ob_ip_1-Calendar.jpg", "ob_ip_1-Maps.jpg", "ob_ip_1-Contacts.jpg", "ob_ip_1-Settings.jpg", "ob_ip_1-Browser.jpg", "ob_ip_1-Files.jpg", "ob_ip_1-Calculator.jpg", "ob_ip_1-Weather.jpg", "ob_ip_1-Podcasts.jpg", "ob_ip_1-Reminders.jpg", "ob_ip_1-Home.jpg", "ob_ip_1-Video.jpg", "ob_ip_1-Wallet.jpg", "ob_ip_1-Books.jpg", "ob_ip_1-Compass.jpg", "ob_ip_1-Health.jpg", "ob_ip_1-Search.jpg", "ob_ip_1-Chat.jpg", "ob_ip_1-Fitness.jpg", "ob_ip_1-Store.jpg", "ob_ip_1-Travel.jpg", "ob_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "ob_ip_2",
+        "collection": "Obsidian",
+        "files": [ "ob_ip_2-Phone.jpg", "ob_ip_2-Messages.jpg", "ob_ip_2-Camera.jpg", "ob_ip_2-Music.jpg", "ob_ip_2-Mail.jpg", "ob_ip_2-Clock.jpg", "ob_ip_2-Photos.jpg", "ob_ip_2-Notes.jpg", "ob_ip_2-Calendar.jpg", "ob_ip_2-Maps.jpg", "ob_ip_2-Contacts.jpg", "ob_ip_2-Settings.jpg", "ob_ip_2-Browser.jpg", "ob_ip_2-Files.jpg", "ob_ip_2-Calculator.jpg", "ob_ip_2-Weather.jpg", "ob_ip_2-Podcasts.jpg", "ob_ip_2-Reminders.jpg", "ob_ip_2-Home.jpg", "ob_ip_2-Video.jpg", "ob_ip_2-Wallet.jpg", "ob_ip_2-Books.jpg", "ob_ip_2-Compass.jpg", "ob_ip_2-Health.jpg", "ob_ip_2-Search.jpg", "ob_ip_2-Chat.jpg", "ob_ip_2-Fitness.jpg", "ob_ip_2-Store.jpg", "ob_ip_2-Travel.jpg", "ob_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "gh_ip_1",
+        "collection": "Ghost",
+        "files": [ "gh_ip_1-Phone.jpg", "gh_ip_1-Messages.jpg", "gh_ip_1-Camera.jpg", "gh_ip_1-Music.jpg", "gh_ip_1-Mail.jpg", "gh_ip_1-Clock.jpg", "gh_ip_1-Photos.jpg", "gh_ip_1-Notes.jpg", "gh_ip_1-Calendar.jpg", "gh_ip_1-Maps.jpg", "gh_ip_1-Contacts.jpg", "gh_ip_1-Settings.jpg", "gh_ip_1-Browser.jpg", "gh_ip_1-Files.jpg", "gh_ip_1-Calculator.jpg", "gh_ip_1-Weather.jpg", "gh_ip_1-Podcasts.jpg", "gh_ip_1-Reminders.jpg", "gh_ip_1-Home.jpg", "gh_ip_1-Video.jpg", "gh_ip_1-Wallet.jpg", "gh_ip_1-Books.jpg", "gh_ip_1-Compass.jpg", "gh_ip_1-Health.jpg", "gh_ip_1-Search.jpg", "gh_ip_1-Chat.jpg", "gh_ip_1-Fitness.jpg", "gh_ip_1-Store.jpg", "gh_ip_1-Travel.jpg", "gh_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "gh_ip_2",
+        "collection": "Ghost",
+        "files": [ "gh_ip_2-Phone.jpg", "gh_ip_2-Messages.jpg", "gh_ip_2-Camera.jpg", "gh_ip_2-Music.jpg", "gh_ip_2-Mail.jpg", "gh_ip_2-Clock.jpg", "gh_ip_2-Photos.jpg", "gh_ip_2-Notes.jpg", "gh_ip_2-Calendar.jpg", "gh_ip_2-Maps.jpg", "gh_ip_2-Contacts.jpg", "gh_ip_2-Settings.jpg", "gh_ip_2-Browser.jpg", "gh_ip_2-Files.jpg", "gh_ip_2-Calculator.jpg", "gh_ip_2-Weather.jpg", "gh_ip_2-Podcasts.jpg", "gh_ip_2-Reminders.jpg", "gh_ip_2-Home.jpg", "gh_ip_2-Video.jpg", "gh_ip_2-Wallet.jpg", "gh_ip_2-Books.jpg", "gh_ip_2-Compass.jpg", "gh_ip_2-Health.jpg", "gh_ip_2-Search.jpg", "gh_ip_2-Chat.jpg", "gh_ip_2-Fitness.jpg", "gh_ip_2-Store.jpg", "gh_ip_2-Travel.jpg", "gh_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "bc_ip_1",
+        "collection": "Blood Chrome",
+        "files": [ "bc_ip_1-Phone.jpg", "bc_ip_1-Messages.jpg", "bc_ip_1-Camera.jpg", "bc_ip_1-Music.jpg", "bc_ip_1-Mail.jpg", "bc_ip_1-Clock.jpg", "bc_ip_1-Photos.jpg", "bc_ip_1-Notes.jpg", "bc_ip_1-Calendar.jpg", "bc_ip_1-Maps.jpg", "bc_ip_1-Contacts.jpg", "bc_ip_1-Settings.jpg", "bc_ip_1-Browser.jpg", "bc_ip_1-Files.jpg", "bc_ip_1-Calculator.jpg", "bc_ip_1-Weather.jpg", "bc_ip_1-Podcasts.jpg", "bc_ip_1-Reminders.jpg", "bc_ip_1-Home.jpg", "bc_ip_1-Video.jpg", "bc_ip_1-Wallet.jpg", "bc_ip_1-Books.jpg", "bc_ip_1-Compass.jpg", "bc_ip_1-Health.jpg", "bc_ip_1-Search.jpg", "bc_ip_1-Chat.jpg", "bc_ip_1-Fitness.jpg", "bc_ip_1-Store.jpg", "bc_ip_1-Travel.jpg", "bc_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "bc_ip_2",
+        "collection": "Blood Chrome",
+        "files": [ "bc_ip_2-Phone.jpg", "bc_ip_2-Messages.jpg", "bc_ip_2-Camera.jpg", "bc_ip_2-Music.jpg", "bc_ip_2-Mail.jpg", "bc_ip_2-Clock.jpg", "bc_ip_2-Photos.jpg", "bc_ip_2-Notes.jpg", "bc_ip_2-Calendar.jpg", "bc_ip_2-Maps.jpg", "bc_ip_2-Contacts.jpg", "bc_ip_2-Settings.jpg", "bc_ip_2-Browser.jpg", "bc_ip_2-Files.jpg", "bc_ip_2-Calculator.jpg", "bc_ip_2-Weather.jpg", "bc_ip_2-Podcasts.jpg", "bc_ip_2-Reminders.jpg", "bc_ip_2-Home.jpg", "bc_ip_2-Video.jpg", "bc_ip_2-Wallet.jpg", "bc_ip_2-Books.jpg", "bc_ip_2-Compass.jpg", "bc_ip_2-Health.jpg", "bc_ip_2-Search.jpg", "bc_ip_2-Chat.jpg", "bc_ip_2-Fitness.jpg", "bc_ip_2-Store.jpg", "bc_ip_2-Travel.jpg", "bc_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "ir_ip_1",
+        "collection": "Iridescent",
+        "files": [ "ir_ip_1-Phone.jpg", "ir_ip_1-Messages.jpg", "ir_ip_1-Camera.jpg", "ir_ip_1-Music.jpg", "ir_ip_1-Mail.jpg", "ir_ip_1-Clock.jpg", "ir_ip_1-Photos.jpg", "ir_ip_1-Notes.jpg", "ir_ip_1-Calendar.jpg", "ir_ip_1-Maps.jpg", "ir_ip_1-Contacts.jpg", "ir_ip_1-Settings.jpg", "ir_ip_1-Browser.jpg", "ir_ip_1-Files.jpg", "ir_ip_1-Calculator.jpg", "ir_ip_1-Weather.jpg", "ir_ip_1-Podcasts.jpg", "ir_ip_1-Reminders.jpg", "ir_ip_1-Home.jpg", "ir_ip_1-Video.jpg", "ir_ip_1-Wallet.jpg", "ir_ip_1-Books.jpg", "ir_ip_1-Compass.jpg", "ir_ip_1-Health.jpg", "ir_ip_1-Search.jpg", "ir_ip_1-Chat.jpg", "ir_ip_1-Fitness.jpg", "ir_ip_1-Store.jpg", "ir_ip_1-Travel.jpg", "ir_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "ir_ip_2",
+        "collection": "Iridescent",
+        "files": [ "ir_ip_2-Phone.jpg", "ir_ip_2-Messages.jpg", "ir_ip_2-Camera.jpg", "ir_ip_2-Music.jpg", "ir_ip_2-Mail.jpg", "ir_ip_2-Clock.jpg", "ir_ip_2-Photos.jpg", "ir_ip_2-Notes.jpg", "ir_ip_2-Calendar.jpg", "ir_ip_2-Maps.jpg", "ir_ip_2-Contacts.jpg", "ir_ip_2-Settings.jpg", "ir_ip_2-Browser.jpg", "ir_ip_2-Files.jpg", "ir_ip_2-Calculator.jpg", "ir_ip_2-Weather.jpg", "ir_ip_2-Podcasts.jpg", "ir_ip_2-Reminders.jpg", "ir_ip_2-Home.jpg", "ir_ip_2-Video.jpg", "ir_ip_2-Wallet.jpg", "ir_ip_2-Books.jpg", "ir_ip_2-Compass.jpg", "ir_ip_2-Health.jpg", "ir_ip_2-Search.jpg", "ir_ip_2-Chat.jpg", "ir_ip_2-Fitness.jpg", "ir_ip_2-Store.jpg", "ir_ip_2-Travel.jpg", "ir_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "bm_ip_1",
+        "collection": "Biomechanical",
+        "files": [ "bm_ip_1-Phone.jpg", "bm_ip_1-Messages.jpg", "bm_ip_1-Camera.jpg", "bm_ip_1-Music.jpg", "bm_ip_1-Mail.jpg", "bm_ip_1-Clock.jpg", "bm_ip_1-Photos.jpg", "bm_ip_1-Notes.jpg", "bm_ip_1-Calendar.jpg", "bm_ip_1-Maps.jpg", "bm_ip_1-Contacts.jpg", "bm_ip_1-Settings.jpg", "bm_ip_1-Browser.jpg", "bm_ip_1-Files.jpg", "bm_ip_1-Calculator.jpg", "bm_ip_1-Weather.jpg", "bm_ip_1-Podcasts.jpg", "bm_ip_1-Reminders.jpg", "bm_ip_1-Home.jpg", "bm_ip_1-Video.jpg", "bm_ip_1-Wallet.jpg", "bm_ip_1-Books.jpg", "bm_ip_1-Compass.jpg", "bm_ip_1-Health.jpg", "bm_ip_1-Search.jpg", "bm_ip_1-Chat.jpg", "bm_ip_1-Fitness.jpg", "bm_ip_1-Store.jpg", "bm_ip_1-Travel.jpg", "bm_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "bm_ip_2",
+        "collection": "Biomechanical",
+        "files": [ "bm_ip_2-Phone.jpg", "bm_ip_2-Messages.jpg", "bm_ip_2-Camera.jpg", "bm_ip_2-Music.jpg", "bm_ip_2-Mail.jpg", "bm_ip_2-Clock.jpg", "bm_ip_2-Photos.jpg", "bm_ip_2-Notes.jpg", "bm_ip_2-Calendar.jpg", "bm_ip_2-Maps.jpg", "bm_ip_2-Contacts.jpg", "bm_ip_2-Settings.jpg", "bm_ip_2-Browser.jpg", "bm_ip_2-Files.jpg", "bm_ip_2-Calculator.jpg", "bm_ip_2-Weather.jpg", "bm_ip_2-Podcasts.jpg", "bm_ip_2-Reminders.jpg", "bm_ip_2-Home.jpg", "bm_ip_2-Video.jpg", "bm_ip_2-Wallet.jpg", "bm_ip_2-Books.jpg", "bm_ip_2-Compass.jpg", "bm_ip_2-Health.jpg", "bm_ip_2-Search.jpg", "bm_ip_2-Chat.jpg", "bm_ip_2-Fitness.jpg", "bm_ip_2-Store.jpg", "bm_ip_2-Travel.jpg", "bm_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "ab_ip_1",
+        "collection": "Abyss",
+        "files": [ "ab_ip_1-Phone.jpg", "ab_ip_1-Messages.jpg", "ab_ip_1-Camera.jpg", "ab_ip_1-Music.jpg", "ab_ip_1-Mail.jpg", "ab_ip_1-Clock.jpg", "ab_ip_1-Photos.jpg", "ab_ip_1-Notes.jpg", "ab_ip_1-Calendar.jpg", "ab_ip_1-Maps.jpg", "ab_ip_1-Contacts.jpg", "ab_ip_1-Settings.jpg", "ab_ip_1-Browser.jpg", "ab_ip_1-Files.jpg", "ab_ip_1-Calculator.jpg", "ab_ip_1-Weather.jpg", "ab_ip_1-Podcasts.jpg", "ab_ip_1-Reminders.jpg", "ab_ip_1-Home.jpg", "ab_ip_1-Video.jpg", "ab_ip_1-Wallet.jpg", "ab_ip_1-Books.jpg", "ab_ip_1-Compass.jpg", "ab_ip_1-Health.jpg", "ab_ip_1-Search.jpg", "ab_ip_1-Chat.jpg", "ab_ip_1-Fitness.jpg", "ab_ip_1-Store.jpg", "ab_ip_1-Travel.jpg", "ab_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "ab_ip_2",
+        "collection": "Abyss",
+        "files": [ "ab_ip_2-Phone.jpg", "ab_ip_2-Messages.jpg", "ab_ip_2-Camera.jpg", "ab_ip_2-Music.jpg", "ab_ip_2-Mail.jpg", "ab_ip_2-Clock.jpg", "ab_ip_2-Photos.jpg", "ab_ip_2-Notes.jpg", "ab_ip_2-Calendar.jpg", "ab_ip_2-Maps.jpg", "ab_ip_2-Contacts.jpg", "ab_ip_2-Settings.jpg", "ab_ip_2-Browser.jpg", "ab_ip_2-Files.jpg", "ab_ip_2-Calculator.jpg", "ab_ip_2-Weather.jpg", "ab_ip_2-Podcasts.jpg", "ab_ip_2-Reminders.jpg", "ab_ip_2-Home.jpg", "ab_ip_2-Video.jpg", "ab_ip_2-Wallet.jpg", "ab_ip_2-Books.jpg", "ab_ip_2-Compass.jpg", "ab_ip_2-Health.jpg", "ab_ip_2-Search.jpg", "ab_ip_2-Chat.jpg", "ab_ip_2-Fitness.jpg", "ab_ip_2-Store.jpg", "ab_ip_2-Travel.jpg", "ab_ip_2-Social.jpg" ]
+      },
+      {
+        "id": "cm_ip_1",
+        "collection": "Corrupted Metal",
+        "files": [ "cm_ip_1-Phone.jpg", "cm_ip_1-Messages.jpg", "cm_ip_1-Camera.jpg", "cm_ip_1-Music.jpg", "cm_ip_1-Mail.jpg", "cm_ip_1-Clock.jpg", "cm_ip_1-Photos.jpg", "cm_ip_1-Notes.jpg", "cm_ip_1-Calendar.jpg", "cm_ip_1-Maps.jpg", "cm_ip_1-Contacts.jpg", "cm_ip_1-Settings.jpg", "cm_ip_1-Browser.jpg", "cm_ip_1-Files.jpg", "cm_ip_1-Calculator.jpg", "cm_ip_1-Weather.jpg", "cm_ip_1-Podcasts.jpg", "cm_ip_1-Reminders.jpg", "cm_ip_1-Home.jpg", "cm_ip_1-Video.jpg", "cm_ip_1-Wallet.jpg", "cm_ip_1-Books.jpg", "cm_ip_1-Compass.jpg", "cm_ip_1-Health.jpg", "cm_ip_1-Search.jpg", "cm_ip_1-Chat.jpg", "cm_ip_1-Fitness.jpg", "cm_ip_1-Store.jpg", "cm_ip_1-Travel.jpg", "cm_ip_1-Social.jpg" ]
+      },
+      {
+        "id": "cm_ip_2",
+        "collection": "Corrupted Metal",
+        "files": [ "cm_ip_2-Phone.jpg", "cm_ip_2-Messages.jpg", "cm_ip_2-Camera.jpg", "cm_ip_2-Music.jpg", "cm_ip_2-Mail.jpg", "cm_ip_2-Clock.jpg", "cm_ip_2-Photos.jpg", "cm_ip_2-Notes.jpg", "cm_ip_2-Calendar.jpg", "cm_ip_2-Maps.jpg", "cm_ip_2-Contacts.jpg", "cm_ip_2-Settings.jpg", "cm_ip_2-Browser.jpg", "cm_ip_2-Files.jpg", "cm_ip_2-Calculator.jpg", "cm_ip_2-Weather.jpg", "cm_ip_2-Podcasts.jpg", "cm_ip_2-Reminders.jpg", "cm_ip_2-Home.jpg", "cm_ip_2-Video.jpg", "cm_ip_2-Wallet.jpg", "cm_ip_2-Books.jpg", "cm_ip_2-Compass.jpg", "cm_ip_2-Health.jpg", "cm_ip_2-Search.jpg", "cm_ip_2-Chat.jpg", "cm_ip_2-Fitness.jpg", "cm_ip_2-Store.jpg", "cm_ip_2-Travel.jpg", "cm_ip_2-Social.jpg" ]
+      }
+    ]
+  },
+  "complete_themes": {
+    "target": 24,
+    "completed": 24,
+    "remaining": 0,
+    "themes": [
+      {
+        "id": "lc-theme-1",
+        "collection": "Liquid Chrome",
+        "wallpaper": "lc_wp_01.jpg",
+        "pack": "lc_ip_1",
+        "keyboard": "lc-liquid-silver",
+        "widgets": [
+          "lc-w-digital",
+          "lc-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "lc-theme-2",
+        "collection": "Liquid Chrome",
+        "wallpaper": "lc_wp_06.jpg",
+        "pack": "lc_ip_2",
+        "keyboard": "lc-mercury-wave",
+        "widgets": [
+          "lc-w-analog",
+          "lc-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "lc-theme-3",
+        "collection": "Liquid Chrome",
+        "wallpaper": "lc_wp_10.jpg",
+        "pack": "lc_ip_1",
+        "keyboard": "lc-polished-chrome",
+        "widgets": [
+          "lc-w-digital",
+          "lc-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "ob-theme-1",
+        "collection": "Obsidian",
+        "wallpaper": "ob_wp_01.jpg",
+        "pack": "ob_ip_1",
+        "keyboard": "ob-obsidian-core",
+        "widgets": [
+          "ob-w-digital",
+          "ob-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "ob-theme-2",
+        "collection": "Obsidian",
+        "wallpaper": "ob_wp_06.jpg",
+        "pack": "ob_ip_2",
+        "keyboard": "ob-black-chrome",
+        "widgets": [
+          "ob-w-analog",
+          "ob-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "ob-theme-3",
+        "collection": "Obsidian",
+        "wallpaper": "ob_wp_10.jpg",
+        "pack": "ob_ip_1",
+        "keyboard": "ob-night-gothic",
+        "widgets": [
+          "ob-w-digital",
+          "ob-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "gh-theme-1",
+        "collection": "Ghost",
+        "wallpaper": "gh_wp_01.jpg",
+        "pack": "gh_ip_1",
+        "keyboard": "gh-ghost-silver",
+        "widgets": [
+          "gh-w-digital",
+          "gh-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "gh-theme-2",
+        "collection": "Ghost",
+        "wallpaper": "gh_wp_06.jpg",
+        "pack": "gh_ip_2",
+        "keyboard": "gh-ethereal-mist",
+        "widgets": [
+          "gh-w-analog",
+          "gh-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "gh-theme-3",
+        "collection": "Ghost",
+        "wallpaper": "gh_wp_10.jpg",
+        "pack": "gh_ip_1",
+        "keyboard": "gh-pale-tribal",
+        "widgets": [
+          "gh-w-digital",
+          "gh-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "bc-theme-1",
+        "collection": "Blood Chrome",
+        "wallpaper": "bc_wp_01.jpg",
+        "pack": "bc_ip_1",
+        "keyboard": "bc-blood-chrome",
+        "widgets": [
+          "bc-w-digital",
+          "bc-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "bc-theme-2",
+        "collection": "Blood Chrome",
+        "wallpaper": "bc_wp_06.jpg",
+        "pack": "bc_ip_2",
+        "keyboard": "bc-crimson-thorn",
+        "widgets": [
+          "bc-w-analog",
+          "bc-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "bc-theme-3",
+        "collection": "Blood Chrome",
+        "wallpaper": "bc_wp_10.jpg",
+        "pack": "bc_ip_1",
+        "keyboard": "bc-dark-velvet",
+        "widgets": [
+          "bc-w-digital",
+          "bc-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "ir-theme-1",
+        "collection": "Iridescent",
+        "wallpaper": "ir_wp_01.jpg",
+        "pack": "ir_ip_1",
+        "keyboard": "ir-prism-chrome",
+        "widgets": [
+          "ir-w-digital",
+          "ir-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "ir-theme-2",
+        "collection": "Iridescent",
+        "wallpaper": "ir_wp_06.jpg",
+        "pack": "ir_ip_2",
+        "keyboard": "ir-violet-sheen",
+        "widgets": [
+          "ir-w-analog",
+          "ir-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "ir-theme-3",
+        "collection": "Iridescent",
+        "wallpaper": "ir_wp_10.jpg",
+        "pack": "ir_ip_1",
+        "keyboard": "ir-oil-slick",
+        "widgets": [
+          "ir-w-digital",
+          "ir-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "bm-theme-1",
+        "collection": "Biomechanical",
+        "wallpaper": "bm_wp_01.jpg",
+        "pack": "bm_ip_1",
+        "keyboard": "bm-titanium-rib",
+        "widgets": [
+          "bm-w-digital",
+          "bm-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "bm-theme-2",
+        "collection": "Biomechanical",
+        "wallpaper": "bm_wp_06.jpg",
+        "pack": "bm_ip_2",
+        "keyboard": "bm-alloy-spine",
+        "widgets": [
+          "bm-w-analog",
+          "bm-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "bm-theme-3",
+        "collection": "Biomechanical",
+        "wallpaper": "bm_wp_10.jpg",
+        "pack": "bm_ip_1",
+        "keyboard": "bm-steel-pulse",
+        "widgets": [
+          "bm-w-digital",
+          "bm-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "ab-theme-1",
+        "collection": "Abyss",
+        "wallpaper": "ab_wp_01.jpg",
+        "pack": "ab_ip_1",
+        "keyboard": "ab-abyss-chrome",
+        "widgets": [
+          "ab-w-digital",
+          "ab-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "ab-theme-2",
+        "collection": "Abyss",
+        "wallpaper": "ab_wp_06.jpg",
+        "pack": "ab_ip_2",
+        "keyboard": "ab-deep-violet",
+        "widgets": [
+          "ab-w-analog",
+          "ab-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "ab-theme-3",
+        "collection": "Abyss",
+        "wallpaper": "ab_wp_10.jpg",
+        "pack": "ab_ip_1",
+        "keyboard": "ab-graphite-haze",
+        "widgets": [
+          "ab-w-digital",
+          "ab-w-calendar"
+        ],
+        "font": "Monospace"
+      },
+      {
+        "id": "cm-theme-1",
+        "collection": "Corrupted Metal",
+        "wallpaper": "cm_wp_01.jpg",
+        "pack": "cm_ip_1",
+        "keyboard": "cm-corrupted-steel",
+        "widgets": [
+          "cm-w-digital",
+          "cm-w-date"
+        ],
+        "font": "Bold Gothic"
+      },
+      {
+        "id": "cm-theme-2",
+        "collection": "Corrupted Metal",
+        "wallpaper": "cm_wp_06.jpg",
+        "pack": "cm_ip_2",
+        "keyboard": "cm-raw-oxide",
+        "widgets": [
+          "cm-w-analog",
+          "cm-w-date"
+        ],
+        "font": "Cursive"
+      },
+      {
+        "id": "cm-theme-3",
+        "collection": "Corrupted Metal",
+        "wallpaper": "cm_wp_10.jpg",
+        "pack": "cm_ip_1",
+        "keyboard": "cm-scratched-alloy",
+        "widgets": [
+          "cm-w-digital",
+          "cm-w-calendar"
+        ],
+        "font": "Monospace"
+      }
+    ]
+  },
+  "provenance": {
+    "existing": "Eight original Liquid Chrome wallpapers retained from the previous batch.",
+    "generated": "Tools/render_cybersigilism.cpp",
+    "wallpaper_dimensions": "1080 × 1920 for the 72 new wallpapers",
+    "icon_dimensions": "512 × 512",
+    "format": "JPEG"
+  }
+}

@@ -1,0 +1,912 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04E7465898215932086B79BA /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A69BBB709258C5443563C2DD /* AppCoordinator.swift */; };
+		1119F604CF0084C3DAD5977A /* ArtworkModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FCF70B12FA2EECE2935473E /* ArtworkModel.swift */; };
+		18FD29C7D4EF763CE0482A38 /* TextStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782C36C24FCEF8373752FC99 /* TextStyle.swift */; };
+		199D1AF559CDCCF0FA3B4FCA /* FontsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 526CC7CD01D4705AB5A94860 /* FontsModel.swift */; };
+		19F82FDD6BFBD713DE6C9A43 /* WidgetArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4E2A618CA6A1EBE446479A /* WidgetArtwork.swift */; };
+		1AD244713926A042ABEF2D80 /* WidgetDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631203F88E87D399905832DC /* WidgetDesign.swift */; };
+		1D46A92ADAB143C550C09D5C /* PersonalModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18EF9EC343ECAE4AA281C68C /* PersonalModel.swift */; };
+		204C970A8BC7AF49DB06CECF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CADAA5ACB197948D7B012D1 /* HomeView.swift */; };
+		26F0356F04BB2CCDE9E97778 /* ThemeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E5F45A9FC26E71145403D4 /* ThemeRepository.swift */; };
+		2CC6D903236B306D0B186FE6 /* ThemeDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8606E20807C8C0ADBA626133 /* ThemeDetail.swift */; };
+		33312EBD6B8A4CEF6619FDF7 /* IconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E2E991D05E347C9FF4689F /* IconView.swift */; };
+		34D238257BF2F61F797257E6 /* WallpaperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FED18CAD04C0AAA0E1C57FD /* WallpaperView.swift */; };
+		39DE85E4B811213B826C993B /* ThemeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E5F45A9FC26E71145403D4 /* ThemeRepository.swift */; };
+		3AC7A879CD099D2D2E84E80F /* ColorPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF859CB6B09756B85513834 /* ColorPicker.swift */; };
+		430D22B387D42CA9EE0BA05E /* LocalThemeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53DEF6452CD0A127BF1DDC73 /* LocalThemeRepository.swift */; };
+		453888DA2DBB5F34EF4ADD60 /* DesignIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1538DEBA9D5D8104DD0E7087 /* DesignIntent.swift */; };
+		47E7FCD88AC1AA1D13E8EBE4 /* TextStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782C36C24FCEF8373752FC99 /* TextStyle.swift */; };
+		51A0E006997B907D6DA46A5F /* FontBatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D0F969E93A6234E1B3B19F /* FontBatApp.swift */; };
+		535B22897B6C603B387B1342 /* KeyboardPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86B8BD0B19A04489BC8FBC86 /* KeyboardPreview.swift */; };
+		542DE5099B0F3B6D2A40AF6A /* FontStyleSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7B5997D6307AEA076198A1 /* FontStyleSelectorView.swift */; };
+		564FCD2300091B705B8A279E /* KeyboardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E46E5BF88B7FD72A774D698E /* KeyboardModel.swift */; };
+		5AA7E9093720A93FB82E3E2A /* FontBatWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9863698A9805739854C014 /* FontBatWidgets.swift */; };
+		66D20347EF27C947D2766D60 /* FontStyleSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7B5997D6307AEA076198A1 /* FontStyleSelectorView.swift */; };
+		69E35B220F4937BAD3589762 /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC682ABFBF398D29A4D0E05D /* SharedStorage.swift */; };
+		6E1A93A283E524385550BA07 /* KeyboardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9DA8B3FCA590A0C76FCE8B1 /* KeyboardTheme.swift */; };
+		71BE2C7B71212C0104970E21 /* DesignEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0524D696180DD5BDDBAF44C7 /* DesignEntry.swift */; };
+		8764BB54FAEBC722220722E3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE675C6BF35719F7040B7CCC /* Assets.xcassets */; };
+		87A1C809948291F7C6F96757 /* FontBatWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D98748F5ABCF4681839F815B /* FontBatWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		881592CE77536D5360E49F0E /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23359FE40AC9B0B62013585D /* Design.swift */; };
+		8F827F7CEE5870061D3B7A6A /* KeyboardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9DA8B3FCA590A0C76FCE8B1 /* KeyboardTheme.swift */; };
+		90752FFDA9AD63ADD82457EE /* DesignProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 983FA316B6F657796D99C695 /* DesignProvider.swift */; };
+		954EA3238104817B2A484637 /* FontBatKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 065C268EE1E315D199F938AA /* FontBatKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		98556172F5F8C8811BDF624B /* WidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF5291FBE9DF4C6ABB6C445A /* WidgetView.swift */; };
+		9AC13DD49C0D2BE48A0D6227 /* KeyboardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9DA8B3FCA590A0C76FCE8B1 /* KeyboardTheme.swift */; };
+		9FCCEB905236C6D215F5BDF5 /* KeyboardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184D13CF35CAA048D0A60332 /* KeyboardController.swift */; };
+		AD4DF8EC4841BED8B70948B8 /* WidgetArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4E2A618CA6A1EBE446479A /* WidgetArtwork.swift */; };
+		AF21E493CFEF3E9917FEFE10 /* DesignWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10CDAFE575771D30D6044B /* DesignWidgetView.swift */; };
+		BA122BE0DAFAE8384D5FA42D /* CustomizeTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8451BEA769DF7159345732B2 /* CustomizeTheme.swift */; };
+		BE4A0F5FF5C9A837D0AEE7AD /* FontsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE8A3DA1171F36FB68343598 /* FontsView.swift */; };
+		C5C36B9925371CB1C33C3F61 /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC682ABFBF398D29A4D0E05D /* SharedStorage.swift */; };
+		C963F024450CCD16D17D0C26 /* KeyboardPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C9BCFA4F18A27498ECD68D5 /* KeyboardPanel.swift */; };
+		CAC44E0150DF8BC40B54C3C1 /* TextStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782C36C24FCEF8373752FC99 /* TextStyle.swift */; };
+		CBE7A945CDBDE3D116C64059 /* ThemesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB9B64E7EBA523727669AD9 /* ThemesView.swift */; };
+		D537A32B009A817994731B0F /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC682ABFBF398D29A4D0E05D /* SharedStorage.swift */; };
+		D85E44F1A0EF669E723E1CBD /* ColorPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF859CB6B09756B85513834 /* ColorPicker.swift */; };
+		D8EBB23EFC386DA895DADBCD /* ThemeEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D255E6206892E27A285F18E /* ThemeEditor.swift */; };
+		DF6E176FACD793A61D865A67 /* ArtworkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD9D7FB3B73CC6C4FD1014C6 /* ArtworkStore.swift */; };
+		E2AFD70D08DDF0F9B9597361 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5530894527F971FC122A9C16 /* KeyboardView.swift */; };
+		E51512AFBFAF704CD23D5331 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D7FC9847C4C782537AF1E1 /* Theme.swift */; };
+		EA49F31F2BBBCFD2B59EDB4B /* Artwork in Resources */ = {isa = PBXBuildFile; fileRef = 6C2C2A7701635B6DD8E4D4A0 /* Artwork */; };
+		F1ED1957F2314AF5F177103E /* PersonalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30EE602B39F5F429F0ACCE42 /* PersonalRepository.swift */; };
+		F3797F876815932DAFD18F93 /* LibraryFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57FBBA0C0D3B43EF87EE09BC /* LibraryFile.swift */; };
+		F39AD41099B89C157D7F9F78 /* KeyboardPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C9BCFA4F18A27498ECD68D5 /* KeyboardPanel.swift */; };
+		F4EDA4EAFAA82FB7106F0F9C /* WidgetEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87FAE4C3EF1E86BDA1AE9C4 /* WidgetEditor.swift */; };
+		F8E4D9174587CDD6BB33E0A8 /* LocalPersonalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF195655324254D822CA404F /* LocalPersonalRepository.swift */; };
+		FC2B3BC12E5EFAA2027013B3 /* WidgetDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631203F88E87D399905832DC /* WidgetDesign.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2E19C8F922718FA2F95B0DA0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4AFFDEEF218EC0CC17F3A96E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2DDFAFB322F6A4D0713D876F;
+			remoteInfo = FontBatKeyboard;
+		};
+		CF0C19761A0A3D1C3DE4E9CF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4AFFDEEF218EC0CC17F3A96E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 50EAD570DCD0E6B9587DE35B;
+			remoteInfo = FontBatWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1FE0DFF3258D44353AAD5AA2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				87A1C809948291F7C6F96757 /* FontBatWidgets.appex in Embed Foundation Extensions */,
+				954EA3238104817B2A484637 /* FontBatKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0524D696180DD5BDDBAF44C7 /* DesignEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignEntry.swift; sourceTree = "<group>"; };
+		065C268EE1E315D199F938AA /* FontBatKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FontBatKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		10A8BE0237ADDE49F4C0745A /* FontBat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FontBat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1538DEBA9D5D8104DD0E7087 /* DesignIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignIntent.swift; sourceTree = "<group>"; };
+		184D13CF35CAA048D0A60332 /* KeyboardController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardController.swift; sourceTree = "<group>"; };
+		18EF9EC343ECAE4AA281C68C /* PersonalModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalModel.swift; sourceTree = "<group>"; };
+		1D255E6206892E27A285F18E /* ThemeEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeEditor.swift; sourceTree = "<group>"; };
+		1FCF70B12FA2EECE2935473E /* ArtworkModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkModel.swift; sourceTree = "<group>"; };
+		23359FE40AC9B0B62013585D /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		2F9863698A9805739854C014 /* FontBatWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontBatWidgets.swift; sourceTree = "<group>"; };
+		30EE602B39F5F429F0ACCE42 /* PersonalRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalRepository.swift; sourceTree = "<group>"; };
+		526CC7CD01D4705AB5A94860 /* FontsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontsModel.swift; sourceTree = "<group>"; };
+		53DEF6452CD0A127BF1DDC73 /* LocalThemeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalThemeRepository.swift; sourceTree = "<group>"; };
+		5530894527F971FC122A9C16 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
+		57FBBA0C0D3B43EF87EE09BC /* LibraryFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryFile.swift; sourceTree = "<group>"; };
+		631203F88E87D399905832DC /* WidgetDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDesign.swift; sourceTree = "<group>"; };
+		67D7FC9847C4C782537AF1E1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		6C2C2A7701635B6DD8E4D4A0 /* Artwork */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Artwork; path = Resources/Artwork; sourceTree = SOURCE_ROOT; };
+		6FED18CAD04C0AAA0E1C57FD /* WallpaperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperView.swift; sourceTree = "<group>"; };
+		782C36C24FCEF8373752FC99 /* TextStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextStyle.swift; sourceTree = "<group>"; };
+		7C9BCFA4F18A27498ECD68D5 /* KeyboardPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardPanel.swift; sourceTree = "<group>"; };
+		8451BEA769DF7159345732B2 /* CustomizeTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomizeTheme.swift; sourceTree = "<group>"; };
+		84E5F45A9FC26E71145403D4 /* ThemeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeRepository.swift; sourceTree = "<group>"; };
+		8606E20807C8C0ADBA626133 /* ThemeDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeDetail.swift; sourceTree = "<group>"; };
+		86B8BD0B19A04489BC8FBC86 /* KeyboardPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardPreview.swift; sourceTree = "<group>"; };
+		8A10CDAFE575771D30D6044B /* DesignWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignWidgetView.swift; sourceTree = "<group>"; };
+		983FA316B6F657796D99C695 /* DesignProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignProvider.swift; sourceTree = "<group>"; };
+		9CADAA5ACB197948D7B012D1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		9E7B5997D6307AEA076198A1 /* FontStyleSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontStyleSelectorView.swift; sourceTree = "<group>"; };
+		A2D0F969E93A6234E1B3B19F /* FontBatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontBatApp.swift; sourceTree = "<group>"; };
+		A69BBB709258C5443563C2DD /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		A87FAE4C3EF1E86BDA1AE9C4 /* WidgetEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetEditor.swift; sourceTree = "<group>"; };
+		A9DA8B3FCA590A0C76FCE8B1 /* KeyboardTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardTheme.swift; sourceTree = "<group>"; };
+		AC682ABFBF398D29A4D0E05D /* SharedStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStorage.swift; sourceTree = "<group>"; };
+		AF195655324254D822CA404F /* LocalPersonalRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPersonalRepository.swift; sourceTree = "<group>"; };
+		B3E2E991D05E347C9FF4689F /* IconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconView.swift; sourceTree = "<group>"; };
+		BB4E2A618CA6A1EBE446479A /* WidgetArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetArtwork.swift; sourceTree = "<group>"; };
+		CD9D7FB3B73CC6C4FD1014C6 /* ArtworkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkStore.swift; sourceTree = "<group>"; };
+		D98748F5ABCF4681839F815B /* FontBatWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FontBatWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF5291FBE9DF4C6ABB6C445A /* WidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetView.swift; sourceTree = "<group>"; };
+		E46E5BF88B7FD72A774D698E /* KeyboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardModel.swift; sourceTree = "<group>"; };
+		EDB9B64E7EBA523727669AD9 /* ThemesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemesView.swift; sourceTree = "<group>"; };
+		EE8A3DA1171F36FB68343598 /* FontsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontsView.swift; sourceTree = "<group>"; };
+		FE675C6BF35719F7040B7CCC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FEF859CB6B09756B85513834 /* ColorPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPicker.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		269386FFA50039D226E0850A /* Entries */ = {
+			isa = PBXGroup;
+			children = (
+				0524D696180DD5BDDBAF44C7 /* DesignEntry.swift */,
+			);
+			path = Entries;
+			sourceTree = "<group>";
+		};
+		2E7599929D8525651AFE1021 /* WidgetBundle */ = {
+			isa = PBXGroup;
+			children = (
+				2F9863698A9805739854C014 /* FontBatWidgets.swift */,
+			);
+			path = WidgetBundle;
+			sourceTree = "<group>";
+		};
+		3703A74949FE709A254C4F76 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				CCB1D77CA1F3CE795D07AE27 /* Fonts */,
+				EF01ABF5779D152F519BF20A /* Home */,
+				4AAC07D154A94495F66D7AFF /* Icons */,
+				C3D3E87AD311DE1E6B3D88D3 /* Keyboard */,
+				7DBB43EC9D174B86708B98DB /* Themes */,
+				BDABB1DCE8F007E2128D4EB3 /* Wallpapers */,
+				6487E0FD6FE3D1CBDAE95287 /* Widgets */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3CCDF3C763BC4BEC5081817E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				AAB0AEF0C35AEBE4C17F7E0D /* DesignSystem */,
+				F4DCBC5A16DF964014E4C473 /* Shared */,
+				B44C8EE22051897A9A430481 /* WidgetRendering */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		493631735CF06E2BBEBB6E54 /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				CD9D7FB3B73CC6C4FD1014C6 /* ArtworkStore.swift */,
+				57FBBA0C0D3B43EF87EE09BC /* LibraryFile.swift */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		4AAC07D154A94495F66D7AFF /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				B3E2E991D05E347C9FF4689F /* IconView.swift */,
+			);
+			path = Icons;
+			sourceTree = "<group>";
+		};
+		4D02A07C9562FF2C529E3E18 /* WidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				8F17109DD1B994A67BF59E11 /* Configuration */,
+				269386FFA50039D226E0850A /* Entries */,
+				67390CB7F63EEF02F2E502EA /* Providers */,
+				C4D3ACF320A13FA8B55769E4 /* Views */,
+				2E7599929D8525651AFE1021 /* WidgetBundle */,
+			);
+			path = WidgetExtension;
+			sourceTree = "<group>";
+		};
+		6487E0FD6FE3D1CBDAE95287 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				18EF9EC343ECAE4AA281C68C /* PersonalModel.swift */,
+				A87FAE4C3EF1E86BDA1AE9C4 /* WidgetEditor.swift */,
+				DF5291FBE9DF4C6ABB6C445A /* WidgetView.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		67390CB7F63EEF02F2E502EA /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				983FA316B6F657796D99C695 /* DesignProvider.swift */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		7DBB43EC9D174B86708B98DB /* Themes */ = {
+			isa = PBXGroup;
+			children = (
+				8451BEA769DF7159345732B2 /* CustomizeTheme.swift */,
+				8606E20807C8C0ADBA626133 /* ThemeDetail.swift */,
+				EDB9B64E7EBA523727669AD9 /* ThemesView.swift */,
+			);
+			path = Themes;
+			sourceTree = "<group>";
+		};
+		8799A35D7716D256E5790FE0 = {
+			isa = PBXGroup;
+			children = (
+				6C2C2A7701635B6DD8E4D4A0 /* Artwork */,
+				D844718E545974E2A40758B7 /* App */,
+				3CCDF3C763BC4BEC5081817E /* Core */,
+				DE6077BD813AED66A5D3A4AF /* Data */,
+				E8851E3F0FCD0304237D372C /* Domain */,
+				3703A74949FE709A254C4F76 /* Features */,
+				894F402F3A2F690174A7E1F3 /* KeyboardExtension */,
+				AECDC9F7101A2CC21E22C22F /* Resources */,
+				4D02A07C9562FF2C529E3E18 /* WidgetExtension */,
+				8B2B5DB9F6B2F4F7DD0096E8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		894F402F3A2F690174A7E1F3 /* KeyboardExtension */ = {
+			isa = PBXGroup;
+			children = (
+				184D13CF35CAA048D0A60332 /* KeyboardController.swift */,
+			);
+			path = KeyboardExtension;
+			sourceTree = "<group>";
+		};
+		8B2B5DB9F6B2F4F7DD0096E8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				10A8BE0237ADDE49F4C0745A /* FontBat.app */,
+				065C268EE1E315D199F938AA /* FontBatKeyboard.appex */,
+				D98748F5ABCF4681839F815B /* FontBatWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8F17109DD1B994A67BF59E11 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				1538DEBA9D5D8104DD0E7087 /* DesignIntent.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		AAB0AEF0C35AEBE4C17F7E0D /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				FEF859CB6B09756B85513834 /* ColorPicker.swift */,
+				23359FE40AC9B0B62013585D /* Design.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		AECDC9F7101A2CC21E22C22F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FE675C6BF35719F7040B7CCC /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B44C8EE22051897A9A430481 /* WidgetRendering */ = {
+			isa = PBXGroup;
+			children = (
+				BB4E2A618CA6A1EBE446479A /* WidgetArtwork.swift */,
+			);
+			path = WidgetRendering;
+			sourceTree = "<group>";
+		};
+		BDABB1DCE8F007E2128D4EB3 /* Wallpapers */ = {
+			isa = PBXGroup;
+			children = (
+				1FCF70B12FA2EECE2935473E /* ArtworkModel.swift */,
+				6FED18CAD04C0AAA0E1C57FD /* WallpaperView.swift */,
+			);
+			path = Wallpapers;
+			sourceTree = "<group>";
+		};
+		C3D3E87AD311DE1E6B3D88D3 /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				E46E5BF88B7FD72A774D698E /* KeyboardModel.swift */,
+				86B8BD0B19A04489BC8FBC86 /* KeyboardPreview.swift */,
+				5530894527F971FC122A9C16 /* KeyboardView.swift */,
+				1D255E6206892E27A285F18E /* ThemeEditor.swift */,
+			);
+			path = Keyboard;
+			sourceTree = "<group>";
+		};
+		C4D3ACF320A13FA8B55769E4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8A10CDAFE575771D30D6044B /* DesignWidgetView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C6217AA200879261ADE9A753 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				AF195655324254D822CA404F /* LocalPersonalRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		CCB1D77CA1F3CE795D07AE27 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				526CC7CD01D4705AB5A94860 /* FontsModel.swift */,
+				EE8A3DA1171F36FB68343598 /* FontsView.swift */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		D12376FFC819B8D144A7AB58 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				67D7FC9847C4C782537AF1E1 /* Theme.swift */,
+				631203F88E87D399905832DC /* WidgetDesign.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D844718E545974E2A40758B7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A69BBB709258C5443563C2DD /* AppCoordinator.swift */,
+				A2D0F969E93A6234E1B3B19F /* FontBatApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DE1BCDDA2F6669CF1707DAA1 /* RepositoryProtocols */ = {
+			isa = PBXGroup;
+			children = (
+				30EE602B39F5F429F0ACCE42 /* PersonalRepository.swift */,
+			);
+			path = RepositoryProtocols;
+			sourceTree = "<group>";
+		};
+		DE6077BD813AED66A5D3A4AF /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				53DEF6452CD0A127BF1DDC73 /* LocalThemeRepository.swift */,
+				493631735CF06E2BBEBB6E54 /* DataSources */,
+				C6217AA200879261ADE9A753 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		E8851E3F0FCD0304237D372C /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				A9DA8B3FCA590A0C76FCE8B1 /* KeyboardTheme.swift */,
+				84E5F45A9FC26E71145403D4 /* ThemeRepository.swift */,
+				D12376FFC819B8D144A7AB58 /* Models */,
+				DE1BCDDA2F6669CF1707DAA1 /* RepositoryProtocols */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		EF01ABF5779D152F519BF20A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				9CADAA5ACB197948D7B012D1 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		F4DCBC5A16DF964014E4C473 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9E7B5997D6307AEA076198A1 /* FontStyleSelectorView.swift */,
+				7C9BCFA4F18A27498ECD68D5 /* KeyboardPanel.swift */,
+				AC682ABFBF398D29A4D0E05D /* SharedStorage.swift */,
+				782C36C24FCEF8373752FC99 /* TextStyle.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2DDFAFB322F6A4D0713D876F /* FontBatKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8644004A9B3FD64CFAFA94E1 /* Build configuration list for PBXNativeTarget "FontBatKeyboard" */;
+			buildPhases = (
+				9317ACBF36FB0EA61C1BD4C5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FontBatKeyboard;
+			packageProductDependencies = (
+			);
+			productName = FontBatKeyboard;
+			productReference = 065C268EE1E315D199F938AA /* FontBatKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		50EAD570DCD0E6B9587DE35B /* FontBatWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC8065F3E2EE8C9F7188C80D /* Build configuration list for PBXNativeTarget "FontBatWidgets" */;
+			buildPhases = (
+				D8D2BED0CBD27E16D505F317 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FontBatWidgets;
+			packageProductDependencies = (
+			);
+			productName = FontBatWidgets;
+			productReference = D98748F5ABCF4681839F815B /* FontBatWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BEB1B7EB0F7F9473BE272147 /* FontBat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1737DB246CC5865A37FFB2B8 /* Build configuration list for PBXNativeTarget "FontBat" */;
+			buildPhases = (
+				B2E8BF4C5E92B1767E6BBD98 /* Sources */,
+				67F5DBF965E1FC4ECEE813F2 /* Resources */,
+				1FE0DFF3258D44353AAD5AA2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				06165C4D692BE5DB23F83F30 /* PBXTargetDependency */,
+				C0257A2AD4460D05FC8C107E /* PBXTargetDependency */,
+			);
+			name = FontBat;
+			packageProductDependencies = (
+			);
+			productName = FontBat;
+			productReference = 10A8BE0237ADDE49F4C0745A /* FontBat.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4AFFDEEF218EC0CC17F3A96E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2DDFAFB322F6A4D0713D876F = {
+						ProvisioningStyle = Automatic;
+					};
+					50EAD570DCD0E6B9587DE35B = {
+						ProvisioningStyle = Automatic;
+					};
+					BEB1B7EB0F7F9473BE272147 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CBF614DD1B7EC34BFB911DFF /* Build configuration list for PBXProject "FontBat" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8799A35D7716D256E5790FE0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8B2B5DB9F6B2F4F7DD0096E8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BEB1B7EB0F7F9473BE272147 /* FontBat */,
+				2DDFAFB322F6A4D0713D876F /* FontBatKeyboard */,
+				50EAD570DCD0E6B9587DE35B /* FontBatWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		67F5DBF965E1FC4ECEE813F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA49F31F2BBBCFD2B59EDB4B /* Artwork in Resources */,
+				8764BB54FAEBC722220722E3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9317ACBF36FB0EA61C1BD4C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				542DE5099B0F3B6D2A40AF6A /* FontStyleSelectorView.swift in Sources */,
+				9FCCEB905236C6D215F5BDF5 /* KeyboardController.swift in Sources */,
+				C963F024450CCD16D17D0C26 /* KeyboardPanel.swift in Sources */,
+				8F827F7CEE5870061D3B7A6A /* KeyboardTheme.swift in Sources */,
+				C5C36B9925371CB1C33C3F61 /* SharedStorage.swift in Sources */,
+				18FD29C7D4EF763CE0482A38 /* TextStyle.swift in Sources */,
+				26F0356F04BB2CCDE9E97778 /* ThemeRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2E8BF4C5E92B1767E6BBD98 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04E7465898215932086B79BA /* AppCoordinator.swift in Sources */,
+				1119F604CF0084C3DAD5977A /* ArtworkModel.swift in Sources */,
+				DF6E176FACD793A61D865A67 /* ArtworkStore.swift in Sources */,
+				3AC7A879CD099D2D2E84E80F /* ColorPicker.swift in Sources */,
+				BA122BE0DAFAE8384D5FA42D /* CustomizeTheme.swift in Sources */,
+				881592CE77536D5360E49F0E /* Design.swift in Sources */,
+				51A0E006997B907D6DA46A5F /* FontBatApp.swift in Sources */,
+				66D20347EF27C947D2766D60 /* FontStyleSelectorView.swift in Sources */,
+				199D1AF559CDCCF0FA3B4FCA /* FontsModel.swift in Sources */,
+				BE4A0F5FF5C9A837D0AEE7AD /* FontsView.swift in Sources */,
+				204C970A8BC7AF49DB06CECF /* HomeView.swift in Sources */,
+				33312EBD6B8A4CEF6619FDF7 /* IconView.swift in Sources */,
+				564FCD2300091B705B8A279E /* KeyboardModel.swift in Sources */,
+				F39AD41099B89C157D7F9F78 /* KeyboardPanel.swift in Sources */,
+				535B22897B6C603B387B1342 /* KeyboardPreview.swift in Sources */,
+				6E1A93A283E524385550BA07 /* KeyboardTheme.swift in Sources */,
+				E2AFD70D08DDF0F9B9597361 /* KeyboardView.swift in Sources */,
+				F3797F876815932DAFD18F93 /* LibraryFile.swift in Sources */,
+				F8E4D9174587CDD6BB33E0A8 /* LocalPersonalRepository.swift in Sources */,
+				430D22B387D42CA9EE0BA05E /* LocalThemeRepository.swift in Sources */,
+				1D46A92ADAB143C550C09D5C /* PersonalModel.swift in Sources */,
+				F1ED1957F2314AF5F177103E /* PersonalRepository.swift in Sources */,
+				D537A32B009A817994731B0F /* SharedStorage.swift in Sources */,
+				47E7FCD88AC1AA1D13E8EBE4 /* TextStyle.swift in Sources */,
+				E51512AFBFAF704CD23D5331 /* Theme.swift in Sources */,
+				2CC6D903236B306D0B186FE6 /* ThemeDetail.swift in Sources */,
+				D8EBB23EFC386DA895DADBCD /* ThemeEditor.swift in Sources */,
+				39DE85E4B811213B826C993B /* ThemeRepository.swift in Sources */,
+				CBE7A945CDBDE3D116C64059 /* ThemesView.swift in Sources */,
+				34D238257BF2F61F797257E6 /* WallpaperView.swift in Sources */,
+				AD4DF8EC4841BED8B70948B8 /* WidgetArtwork.swift in Sources */,
+				1AD244713926A042ABEF2D80 /* WidgetDesign.swift in Sources */,
+				F4EDA4EAFAA82FB7106F0F9C /* WidgetEditor.swift in Sources */,
+				98556172F5F8C8811BDF624B /* WidgetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8D2BED0CBD27E16D505F317 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D85E44F1A0EF669E723E1CBD /* ColorPicker.swift in Sources */,
+				71BE2C7B71212C0104970E21 /* DesignEntry.swift in Sources */,
+				453888DA2DBB5F34EF4ADD60 /* DesignIntent.swift in Sources */,
+				90752FFDA9AD63ADD82457EE /* DesignProvider.swift in Sources */,
+				AF21E493CFEF3E9917FEFE10 /* DesignWidgetView.swift in Sources */,
+				5AA7E9093720A93FB82E3E2A /* FontBatWidgets.swift in Sources */,
+				9AC13DD49C0D2BE48A0D6227 /* KeyboardTheme.swift in Sources */,
+				69E35B220F4937BAD3589762 /* SharedStorage.swift in Sources */,
+				CAC44E0150DF8BC40B54C3C1 /* TextStyle.swift in Sources */,
+				19F82FDD6BFBD713DE6C9A43 /* WidgetArtwork.swift in Sources */,
+				FC2B3BC12E5EFAA2027013B3 /* WidgetDesign.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		06165C4D692BE5DB23F83F30 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 50EAD570DCD0E6B9587DE35B /* FontBatWidgets */;
+			targetProxy = CF0C19761A0A3D1C3DE4E9CF /* PBXContainerItemProxy */;
+		};
+		C0257A2AD4460D05FC8C107E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2DDFAFB322F6A4D0713D876F /* FontBatKeyboard */;
+			targetProxy = 2E19C8F922718FA2F95B0DA0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F0D6C5BDD28E6E5F2D335ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the wallpapers and shortcut icons you choose to Photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.linhpq.FontBat;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		532AFE8C43EBC6F5449DA4B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_FILE = Resources/Keyboard.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.linhpq.FontBat.Keyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5A89D4A9A90062F5C9D6010C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_FILE = Resources/Widgets.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.linhpq.FontBat.Widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A8F6FD8411A7B986001F25BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save the wallpapers and shortcut icons you choose to Photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.linhpq.FontBat;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B48545880A514B7BDEA5A75D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_FILE = Resources/Keyboard.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.linhpq.FontBat.Keyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B4EDCF26625CBA692D90AF12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_FILE = Resources/Widgets.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.linhpq.FontBat.Widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C22C62375E8FD07B403D3A68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Resources/FontBat.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C96E62F4242147C763ED9183 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Resources/FontBat.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1737DB246CC5865A37FFB2B8 /* Build configuration list for PBXNativeTarget "FontBat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F0D6C5BDD28E6E5F2D335ED /* Debug */,
+				A8F6FD8411A7B986001F25BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8644004A9B3FD64CFAFA94E1 /* Build configuration list for PBXNativeTarget "FontBatKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				532AFE8C43EBC6F5449DA4B4 /* Debug */,
+				B48545880A514B7BDEA5A75D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BC8065F3E2EE8C9F7188C80D /* Build configuration list for PBXNativeTarget "FontBatWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A89D4A9A90062F5C9D6010C /* Debug */,
+				B4EDCF26625CBA692D90AF12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CBF614DD1B7EC34BFB911DFF /* Build configuration list for PBXProject "FontBat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C96E62F4242147C763ED9183 /* Debug */,
+				C22C62375E8FD07B403D3A68 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4AFFDEEF218EC0CC17F3A96E /* Project object */;
+}
